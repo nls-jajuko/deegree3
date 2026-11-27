@@ -336,6 +336,7 @@ public class FeatureBuilderRelational implements FeatureBuilder {
 					}
 				}
 				else {
+					features.add(feature);
 					LOG.debug("Cache hit.");
 				}
 			}
