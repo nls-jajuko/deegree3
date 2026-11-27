@@ -329,7 +329,8 @@ public class FeatureBuilderRelational implements FeatureBuilder {
 									mapping);
 						}
 					}
-					features.add(ft.newFeature(gmlId, props, null));
+					feature = ft.newFeature(gmlId, props, null);
+					features.add(feature);
 					if (fs.getCache() != null) {
 						fs.getCache().add(feature);
 					}
